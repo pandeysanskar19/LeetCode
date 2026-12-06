@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pandeysanskar19/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -62,4 +63,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeysanskar19/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
