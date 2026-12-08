@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/pandeysanskar19/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pandeysanskar19/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/pandeysanskar19/LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
