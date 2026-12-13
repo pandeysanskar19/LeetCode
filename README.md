@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeysanskar19/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/pandeysanskar19/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
 | [1844-replace-all-digits-with-characters](https://github.com/pandeysanskar19/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeysanskar19/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/pandeysanskar19/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/pandeysanskar19/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
