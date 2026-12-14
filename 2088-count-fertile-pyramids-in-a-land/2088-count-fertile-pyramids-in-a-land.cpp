@@ -1,0 +1,45 @@
+class Solution {
+public:
+    int countPyramids(vector<vector<int>>& grid) {
+        int m = static_cast<int>(grid.size());
+        int n = static_cast<int>(grid[0].size());
+        int total = 0;
+
+        // 1. Standard pyramids (apex at top, expanding downward)
+        vector<vector<int>> dp(m, vector<int>(n, 0));
+        for (int r = m - 1; r >= 0; --r) {
+            for (int c = 0; c < n; ++c) {
+                if (grid[r][c] == 0) {
+                    dp[r][c] = 0;
+                } else if (r == m - 1 || c == 0 || c == n - 1) {
+                    dp[r][c] = 1;
+                } else {
+                    int best = min({dp[r + 1][c - 1], dp[r + 1][c], dp[r + 1][c + 1]});
+                    dp[r][c] = 1 + best;
+                }
+                if (dp[r][c] > 1) {
+                    total += dp[r][c] - 1;
+                }
+            }
+        }
+
+        // 2. Inverse pyramids (apex at bottom, expanding upward)
+        for (int r = 0; r < m; ++r) {
+            for (int c = 0; c < n; ++c) {
+                if (grid[r][c] == 0) {
+                    dp[r][c] = 0;
+                } else if (r == 0 || c == 0 || c == n - 1) {
+                    dp[r][c] = 1;
+                } else {
+                    int best = min({dp[r - 1][c - 1], dp[r - 1][c], dp[r - 1][c + 1]});
+                    dp[r][c] = 1 + best;
+                }
+                if (dp[r][c] > 1) {
+                    total += dp[r][c] - 1;
+                }
+            }
+        }
+
+        return total;
+    }
+};
