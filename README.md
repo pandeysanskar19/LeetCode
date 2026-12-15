@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
 | [1992-find-all-groups-of-farmland](https://github.com/pandeysanskar19/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pandeysanskar19/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeysanskar19/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
 | [2295-replace-elements-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pandeysanskar19/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
@@ -130,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/pandeysanskar19/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
