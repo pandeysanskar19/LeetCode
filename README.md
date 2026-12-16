@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/pandeysanskar19/LeetCode/tree/master/0735-asteroid-collision) |
 | [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
 | [1992-find-all-groups-of-farmland](https://github.com/pandeysanskar19/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pandeysanskar19/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -77,10 +78,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/pandeysanskar19/LeetCode/tree/master/0735-asteroid-collision) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeysanskar19/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/pandeysanskar19/LeetCode/tree/master/0735-asteroid-collision) |
 | [2295-replace-elements-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeysanskar19/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
