@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/pandeysanskar19/LeetCode/tree/master/0735-asteroid-collision) |
 | [0848-shifting-letters](https://github.com/pandeysanskar19/LeetCode/tree/master/0848-shifting-letters) |
+| [0908-smallest-range-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0908-smallest-range-i) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pandeysanskar19/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/pandeysanskar19/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pandeysanskar19/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0908-smallest-range-i](https://github.com/pandeysanskar19/LeetCode/tree/master/0908-smallest-range-i) |
 | [1201-ugly-number-iii](https://github.com/pandeysanskar19/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pandeysanskar19/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
