@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/pandeysanskar19/LeetCode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/pandeysanskar19/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -191,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/pandeysanskar19/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/pandeysanskar19/LeetCode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pandeysanskar19/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pandeysanskar19/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
